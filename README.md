@@ -21,7 +21,7 @@ Le traitement est divisé en 4 étapes clés :
 4.  **Audit de Rapprochement** : Comparaison ligne à ligne entre le calcul issu du GL et les montants de la BG.
 
 ## Aperçu du Workflow
-![Workflow Alteryx](./Screenshots/TP1.PNG)
+![Mon Workflow Alteryx](TP1.PNG)
 *(Capture d'écran montrant l'enchaînement des outils de préparation et de jointure)*
 
 ##  Résultats & Livrables
