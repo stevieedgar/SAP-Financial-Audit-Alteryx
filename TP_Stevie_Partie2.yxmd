@@ -1,0 +1,411 @@
+<?xml version="1.0"?>
+<AlteryxDocument yxmdVer="2025.1" RunE2="T">
+  <Nodes>
+    <Node ToolID="6">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="282" y="354" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="[Solde ouverture]-[Solde cloture]" field="Solde_BG" size="19.2" type="FixedDecimal" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText><![CDATA[Solde_BG = [Solde ouverture]-[Solde cloture]
+]]></DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="7">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+        <Position x="426" y="246" />
+      </GuiSettings>
+      <Properties>
+        <Configuration joinByRecordPos="False">
+          <JoinInfo connection="Left">
+            <Field field="N° Compte" />
+            <Field field="Libellé compte" />
+            <Field field="Entité" />
+          </JoinInfo>
+          <JoinInfo connection="Right">
+            <Field field="N° compte" />
+            <Field field="Libellé compte" />
+            <Field field="Entité" />
+          </JoinInfo>
+          <SelectConfiguration>
+            <Configuration outputConnection="Join">
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Right_Entité" selected="False" rename="Right_Entité" input="Right_" />
+                <SelectField field="Right_N° compte" selected="False" rename="Right_N° compte" input="Right_" />
+                <SelectField field="Right_Libellé compte" selected="False" rename="Right_Libellé compte" input="Right_" />
+                <SelectField field="Right_Solde ouverture" selected="False" input="Right_" />
+                <SelectField field="Right_Solde cloture" selected="False" input="Right_" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+          </SelectConfiguration>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+    </Node>
+    <Node ToolID="9">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="618" y="246" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="ABS([Solde_BG])-ABS([Solde_GL])" field="Ecart" size="19.2" type="FixedDecimal" enabled="true" />
+            <FormulaField expression="If [Ecart] = 0 then &quot;OK&quot; &#xA;else &quot;NOK&quot;&#xA;endif" field="OK/NOK" size="1073741823" type="V_WString" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Ecart = ABS([Solde_BG])-ABS([Solde_GL])
+OK/NOK = If [Ecart] = 0 then "OK" 
+else ...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="10">
+      <GuiSettings Plugin="AlteryxSpatialPluginsGui.Summarize.Summarize">
+        <Position x="162" y="102" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <SummarizeFields>
+            <SummarizeField field="Entité" action="GroupBy" rename="Entité" />
+            <SummarizeField field="Nom entité" action="GroupBy" rename="Nom entité" />
+            <SummarizeField field="N° Compte" action="GroupBy" rename="N° Compte" />
+            <SummarizeField field="Libellé compte" action="GroupBy" rename="Libellé compte" />
+            <SummarizeField field="Solde" action="Sum" rename="Sum_Solde" />
+          </SummarizeFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxSummarize" />
+    </Node>
+    <Node ToolID="11">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="270" y="102" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="Sum_Solde" selected="True" rename="Solde_GL" type="FixedDecimal" size="19.2" />
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="13">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="162" y="342" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="Solde ouverture" selected="True" type="FixedDecimal" size="19.2" />
+            <SelectField field="Solde cloture" selected="True" type="FixedDecimal" size="19.2" />
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="2">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+        <Position x="42" y="342" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Passwords />
+          <File OutputFileName="" RecordLimit="" SearchSubDirs="False" FileFormat="25">C:\Users\Stevie\Downloads\Tp noté Alteryx\Balance générale.xlsx|||`Sheet1$`</File>
+          <FormatSpecificOptions>
+            <FirstRowData>False</FirstRowData>
+            <ImportLine>1</ImportLine>
+          </FormatSpecificOptions>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Balance générale.xlsx
+Query=`Sheet1$`</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <Dependencies>
+          <Implicit />
+        </Dependencies>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Entité" size="255" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\Balance générale.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="N° compte" size="255" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\Balance générale.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Libellé compte" size="255" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\Balance générale.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Solde ouverture" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\Balance générale.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Solde cloture" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\Balance générale.xlsx|||`Sheet1$`" type="Double" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+    </Node>
+    <Node ToolID="15">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+        <Position x="54" y="102" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Passwords />
+          <File OutputFileName="" RecordLimit="" SearchSubDirs="False" FileFormat="25">C:\Users\Stevie\Downloads\Tp noté Alteryx\Objectif_stevie.xlsx|||`Feuille1$`</File>
+          <FormatSpecificOptions>
+            <FirstRowData>False</FirstRowData>
+            <ImportLine>1</ImportLine>
+          </FormatSpecificOptions>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Objectif_stevie.xlsx
+Query=`Feuille1$`</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <Dependencies>
+          <Implicit />
+        </Dependencies>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Entité" size="255" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\Objectif_stevie.xlsx|||`Feuille1$`" type="V_String" />
+            <Field name="Nom entité" size="255" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\Objectif_stevie.xlsx|||`Feuille1$`" type="V_String" />
+            <Field name="Année" size="255" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\Objectif_stevie.xlsx|||`Feuille1$`" type="V_String" />
+            <Field name="N° écriture" size="255" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\Objectif_stevie.xlsx|||`Feuille1$`" type="V_String" />
+            <Field name="N° ligne écriture" size="255" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\Objectif_stevie.xlsx|||`Feuille1$`" type="V_String" />
+            <Field name="Date de saisie" size="255" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\Objectif_stevie.xlsx|||`Feuille1$`" type="V_String" />
+            <Field name="Code user" size="255" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\Objectif_stevie.xlsx|||`Feuille1$`" type="V_String" />
+            <Field name="Manuel/Automatique" size="255" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\Objectif_stevie.xlsx|||`Feuille1$`" type="V_String" />
+            <Field name="Date comptable" size="255" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\Objectif_stevie.xlsx|||`Feuille1$`" type="V_String" />
+            <Field name="Date pièce" size="255" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\Objectif_stevie.xlsx|||`Feuille1$`" type="V_String" />
+            <Field name="Période" size="255" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\Objectif_stevie.xlsx|||`Feuille1$`" type="V_String" />
+            <Field name="Code journal" size="255" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\Objectif_stevie.xlsx|||`Feuille1$`" type="V_String" />
+            <Field name="Libellé journal" size="255" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\Objectif_stevie.xlsx|||`Feuille1$`" type="V_String" />
+            <Field name="Libellé écriture" size="255" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\Objectif_stevie.xlsx|||`Feuille1$`" type="V_String" />
+            <Field name="Devise" size="255" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\Objectif_stevie.xlsx|||`Feuille1$`" type="V_String" />
+            <Field name="Taux de change" size="255" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\Objectif_stevie.xlsx|||`Feuille1$`" type="V_String" />
+            <Field name="Statut" size="255" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\Objectif_stevie.xlsx|||`Feuille1$`" type="V_String" />
+            <Field name="Libellé ligne écriture" size="255" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\Objectif_stevie.xlsx|||`Feuille1$`" type="V_String" />
+            <Field name="Débit" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\Objectif_stevie.xlsx|||`Feuille1$`" type="Double" />
+            <Field name="Crédit" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\Objectif_stevie.xlsx|||`Feuille1$`" type="Double" />
+            <Field name="Solde" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\Objectif_stevie.xlsx|||`Feuille1$`" type="Double" />
+            <Field name="N° Compte" size="255" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\Objectif_stevie.xlsx|||`Feuille1$`" type="V_String" />
+            <Field name="Libellé compte" size="255" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\Objectif_stevie.xlsx|||`Feuille1$`" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+    </Node>
+    <Node ToolID="17">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileOutput.DbFileOutput">
+        <Position x="726" y="234" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <File MaxRecords="" FileFormat="25">C:\Users\Stevie\Downloads\Tp noté Alteryx\Objectif_stevie2.xlsx|||Feuille1</File>
+          <Passwords />
+          <Disable>False</Disable>
+          <FormatSpecificOptions>
+            <MipTenantId />
+            <PreserveFormat>False</PreserveFormat>
+            <MipSensitivity />
+            <UNCLocal>False</UNCLocal>
+            <SkipFieldNames>False</SkipFieldNames>
+            <SuppressBlankFile>False</SuppressBlankFile>
+            <OutputOption>Create</OutputOption>
+          </FormatSpecificOptions>
+          <MultiFile value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Objectif_stevie2.xlsx
+Query=Feuille1</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <Dependencies>
+          <Implicit />
+        </Dependencies>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileOutput" />
+    </Node>
+    <Node ToolID="18">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Union.Union">
+        <Position x="534" y="246" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <ByName_ErrorMode>Warning</ByName_ErrorMode>
+          <ByName_OutputMode>All</ByName_OutputMode>
+          <Mode>ByName</Mode>
+          <SetOutputOrder value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxUnion" />
+    </Node>
+    <Node ToolID="19">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+        <Position x="342" y="114" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Mode>Simple</Mode>
+          <Simple>
+            <Operator>=</Operator>
+            <Field>Nom entité</Field>
+            <Operands>
+              <IgnoreTimeInDateTime>True</IgnoreTimeInDateTime>
+              <DateType>fixed</DateType>
+              <PeriodDate>2026-03-05 12:49:22</PeriodDate>
+              <PeriodType>
+              </PeriodType>
+              <PeriodCount>0</PeriodCount>
+              <StartDate>2026-03-05 12:49:22</StartDate>
+              <EndDate>2026-03-05 12:49:22</EndDate>
+              <Operand>""</Operand>
+            </Operands>
+          </Simple>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>[Nom entité] = "" + '"' + "" + '"' + ""</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+    </Node>
+  </Nodes>
+  <Connections>
+    <Connection>
+      <Origin ToolID="6" Connection="Output" />
+      <Destination ToolID="7" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="19" Connection="True" />
+      <Destination ToolID="7" Connection="Left" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="7" Connection="Join" />
+      <Destination ToolID="18" Connection="Input" />
+    </Connection>
+    <Connection name="#2">
+      <Origin ToolID="7" Connection="Left" />
+      <Destination ToolID="18" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="9" Connection="Output" />
+      <Destination ToolID="17" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="10" Connection="Output" />
+      <Destination ToolID="11" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="11" Connection="Output" />
+      <Destination ToolID="19" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="13" Connection="Output" />
+      <Destination ToolID="6" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="2" Connection="Output" />
+      <Destination ToolID="13" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="15" Connection="Output" />
+      <Destination ToolID="10" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="18" Connection="Output" />
+      <Destination ToolID="9" Connection="Input" />
+    </Connection>
+  </Connections>
+  <Properties>
+    <Memory default="True" />
+    <GlobalRecordLimit value="0" />
+    <TempFiles default="True" />
+    <Annotation on="True" includeToolName="False" />
+    <ConvErrorLimit value="10" />
+    <ConvErrorLimit_Stop value="False" />
+    <CancelOnError value="False" />
+    <DisableBrowse value="False" />
+    <EnablePerformanceProfiling value="False" />
+    <RunWithE2 value="True" />
+    <DefaultTZ value="Local" />
+    <PredictiveToolsCodePage value="1252" />
+    <DisableAllOutput value="False" />
+    <ShowAllMacroMessages value="False" />
+    <ShowConnectionStatusIsOn value="True" />
+    <ShowConnectionStatusOnlyWhenRunning value="True" />
+    <ZoomLevel value="0" />
+    <LayoutType>Horizontal</LayoutType>
+    <IsTemplate value="False" />
+    <MetaInfo>
+      <NameIsFileName value="True" />
+      <Name>TP_Stevie_Partie2</Name>
+      <Description />
+      <RootToolName />
+      <ToolVersion />
+      <ToolInDb value="False" />
+      <CategoryName />
+      <SearchTags />
+      <Author />
+      <Company />
+      <Copyright />
+      <DescriptionLink actual="" displayed="" />
+      <Example>
+        <Description />
+        <File />
+      </Example>
+      <WorkflowId value="ee6002db-b70c-49cb-9092-fe231466cdb3" />
+      <Telemetry>
+        <PreviousWorkflowId value="04b52052-fbb7-4a9f-8153-1b7741d4cf39" />
+        <OriginWorkflowId value="18d1f99b-0172-4802-acfa-d92dd73b41b8" />
+      </Telemetry>
+      <PlatformWorkflowId value="" />
+    </MetaInfo>
+    <Events>
+      <Enabled value="True" />
+    </Events>
+  </Properties>
+</AlteryxDocument>

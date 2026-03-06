@@ -1,0 +1,1164 @@
+<?xml version="1.0"?>
+<AlteryxDocument yxmdVer="2025.1" RunE2="T">
+  <Nodes>
+    <Node ToolID="8">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="150" y="54" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="MANDT" selected="True" rename="Mandant/Client SAP" />
+            <SelectField field="BUKRS" selected="True" rename="Code entité" />
+            <SelectField field="BELNR" selected="True" rename="N° écriture" />
+            <SelectField field="GJAHR" selected="True" rename="Année" />
+            <SelectField field="CPUDT" selected="True" rename="Date de saisie" />
+            <SelectField field="USNAM" selected="True" rename="Code user" />
+            <SelectField field="BUDAT" selected="True" rename="Date comptable" />
+            <SelectField field="BLDAT" selected="True" rename="Date pièce" />
+            <SelectField field="MONAT" selected="True" rename="Période" />
+            <SelectField field="BLART" selected="True" rename="Code journal" />
+            <SelectField field="BKTXT" selected="True" rename="Libellé écriture" />
+            <SelectField field="WAERS" selected="True" rename="Devise" />
+            <SelectField field="HWAER" selected="True" rename="Devise entité" />
+            <SelectField field="KURSF" selected="True" rename="Taux de change" />
+            <SelectField field="TCODE" selected="True" rename="Code transaction" />
+            <SelectField field="BSTAT" selected="True" rename="Statut" />
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="11">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="282" y="354" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="MANDT" selected="True" rename="Client" />
+            <SelectField field="BUKRS" selected="True" rename="Code entité" />
+            <SelectField field="KTOPL" selected="True" rename="Plan comptable" />
+            <SelectField field="SPRAS" selected="True" rename="Langue" />
+            <SelectField field="BUTXT" selected="True" rename="Nom entité" />
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="12">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="138" y="174" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="RCLNT" selected="True" rename="Client" />
+            <SelectField field="RBUKRS" selected="True" rename="Code entité" />
+            <SelectField field="BELNR" selected="True" rename="N° écriture" />
+            <SelectField field="GJAHR" selected="True" rename="Année" />
+            <SelectField field="BUZEI" selected="True" rename="N° ligne écriture" />
+            <SelectField field="SGTXT" selected="True" rename="Libellé ligne écriture" />
+            <SelectField field="DRCRK" selected="True" rename="Sens" />
+            <SelectField field="WSL" selected="True" rename="Montant" type="FixedDecimal" size="19.2" />
+            <SelectField field="HSL" selected="True" rename="Montant devise" />
+            <SelectField field="RACCT" selected="True" rename="Compte" />
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="13">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+        <Position x="474" y="354" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Mode>Simple</Mode>
+          <Simple>
+            <Operator>=</Operator>
+            <Field>Langue</Field>
+            <Operands>
+              <IgnoreTimeInDateTime>True</IgnoreTimeInDateTime>
+              <DateType>fixed</DateType>
+              <PeriodDate>2026-03-05 09:52:33</PeriodDate>
+              <PeriodType>
+              </PeriodType>
+              <PeriodCount>0</PeriodCount>
+              <Operand>F</Operand>
+              <StartDate>2026-03-05 09:52:33</StartDate>
+              <EndDate>2026-03-05 09:52:33</EndDate>
+            </Operands>
+          </Simple>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>[Langue] = "F"</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+    </Node>
+    <Node ToolID="14">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+        <Position x="222" y="174" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Mode>Simple</Mode>
+          <Simple>
+            <Operator>=</Operator>
+            <Field>Année</Field>
+            <Operands>
+              <IgnoreTimeInDateTime>True</IgnoreTimeInDateTime>
+              <DateType>fixed</DateType>
+              <PeriodDate>2026-03-05 09:52:16</PeriodDate>
+              <PeriodType>
+              </PeriodType>
+              <PeriodCount>0</PeriodCount>
+              <Operand>2023</Operand>
+              <StartDate>2026-03-05 09:52:16</StartDate>
+              <EndDate>2026-03-05 09:52:16</EndDate>
+            </Operands>
+          </Simple>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>[Année] = "2023"</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+    </Node>
+    <Node ToolID="15">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+        <Position x="438" y="90" />
+      </GuiSettings>
+      <Properties>
+        <Configuration joinByRecordPos="False">
+          <JoinInfo connection="Left">
+            <Field field="Code entité" />
+            <Field field="N° écriture" />
+            <Field field="Année" />
+          </JoinInfo>
+          <JoinInfo connection="Right">
+            <Field field="Code entité" />
+            <Field field="N° écriture" />
+            <Field field="Année" />
+          </JoinInfo>
+          <SelectConfiguration>
+            <Configuration outputConnection="Join">
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Right_Code entité" selected="False" rename="Right_Code entité" input="Right_" />
+                <SelectField field="Right_N° écriture" selected="False" rename="Right_N° écriture" input="Right_" />
+                <SelectField field="Right_Année" selected="False" rename="Right_Année" input="Right_" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+          </SelectConfiguration>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+    </Node>
+    <Node ToolID="18">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+        <Position x="750" y="126" />
+      </GuiSettings>
+      <Properties>
+        <Configuration joinByRecordPos="False">
+          <JoinInfo connection="Left">
+            <Field field="Code entité" />
+            <Field field="Client" />
+          </JoinInfo>
+          <JoinInfo connection="Right">
+            <Field field="Code entité" />
+            <Field field="Client" />
+          </JoinInfo>
+          <SelectConfiguration>
+            <Configuration outputConnection="Join">
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Right_Client" selected="False" rename="Right_Client" input="Right_" />
+                <SelectField field="Right_Code entité" selected="False" rename="Right_Code entité" input="Right_" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+          </SelectConfiguration>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+    </Node>
+    <Node ToolID="19">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Union.Union">
+        <Position x="666" y="366" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <ByName_ErrorMode>Warning</ByName_ErrorMode>
+          <ByName_OutputMode>All</ByName_OutputMode>
+          <Mode>ByName</Mode>
+          <SetOutputOrder value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxUnion" />
+    </Node>
+    <Node ToolID="22">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="282" y="450" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="MANDT" selected="True" rename="Client" />
+            <SelectField field="SAKNR" selected="True" rename="Compte" />
+            <SelectField field="SPRAS" selected="True" rename="Langue" />
+            <SelectField field="KTOPL" selected="True" rename="Plan comptable" />
+            <SelectField field="TXT50" selected="True" rename="Libellé compte" />
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="23">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+        <Position x="738" y="474" />
+      </GuiSettings>
+      <Properties>
+        <Configuration joinByRecordPos="False">
+          <JoinInfo connection="Left">
+            <Field field="Client" />
+            <Field field="Plan comptable" />
+            <Field field="Compte" />
+          </JoinInfo>
+          <JoinInfo connection="Right">
+            <Field field="Client" />
+            <Field field="Plan comptable" />
+            <Field field="Compte" />
+          </JoinInfo>
+          <SelectConfiguration>
+            <Configuration outputConnection="Join">
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Right_Client" selected="False" rename="Right_Client" input="Right_" />
+                <SelectField field="Right_Compte" selected="False" rename="Right_Compte" input="Right_" />
+                <SelectField field="Right_Langue" selected="False" rename="Right_Langue" input="Right_" />
+                <SelectField field="Right_Plan comptable" selected="False" rename="Right_Plan comptable" input="Right_" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+          </SelectConfiguration>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+    </Node>
+    <Node ToolID="25">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Union.Union">
+        <Position x="1038" y="546" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <ByName_ErrorMode>Warning</ByName_ErrorMode>
+          <ByName_OutputMode>All</ByName_OutputMode>
+          <Mode>ByName</Mode>
+          <SetOutputOrder value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxUnion" />
+    </Node>
+    <Node ToolID="27">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="282" y="546" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="MANDT" selected="True" rename="Client" />
+            <SelectField field="BLART" selected="True" rename="Code journal" />
+            <SelectField field="SPRAS" selected="True" rename="Langue" />
+            <SelectField field="LTEXT" selected="True" rename="Libellé journal" />
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="29">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+        <Position x="1110" y="606" />
+      </GuiSettings>
+      <Properties>
+        <Configuration joinByRecordPos="False">
+          <JoinInfo connection="Left">
+            <Field field="Client" />
+            <Field field="Code journal" />
+          </JoinInfo>
+          <JoinInfo connection="Right">
+            <Field field="Client" />
+            <Field field="Code journal" />
+          </JoinInfo>
+          <SelectConfiguration>
+            <Configuration outputConnection="Join">
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Right_Client" selected="False" rename="Right_Client" input="Right_" />
+                <SelectField field="Right_Code journal" selected="False" rename="Right_Code journal" input="Right_" />
+                <SelectField field="Right_Langue" selected="False" rename="Right_Langue" input="Right_" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+          </SelectConfiguration>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+    </Node>
+    <Node ToolID="30">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Union.Union">
+        <Position x="1278" y="702" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <ByName_ErrorMode>Warning</ByName_ErrorMode>
+          <ByName_OutputMode>All</ByName_OutputMode>
+          <Mode>ByName</Mode>
+          <SetOutputOrder value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxUnion" />
+    </Node>
+    <Node ToolID="31">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="282" y="654" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="MANDT" selected="True" rename="Client" />
+            <SelectField field="BNAME" selected="True" rename="Code user" />
+            <SelectField field="USTYP" selected="True" rename="Manuel/Automatique" />
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="32">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+        <Position x="1458" y="654" />
+      </GuiSettings>
+      <Properties>
+        <Configuration joinByRecordPos="False">
+          <JoinInfo connection="Left">
+            <Field field="Code user" />
+            <Field field="Client" />
+          </JoinInfo>
+          <JoinInfo connection="Right">
+            <Field field="Code user" />
+            <Field field="Client" />
+          </JoinInfo>
+          <SelectConfiguration>
+            <Configuration outputConnection="Join">
+              <OrderChanged value="True" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Left_Code entité" selected="True" input="Left_" />
+                <SelectField field="Left_Nom entité" selected="True" input="Left_" />
+                <SelectField field="Left_Année" selected="True" input="Left_" />
+                <SelectField field="Left_N° écriture" selected="True" input="Left_" />
+                <SelectField field="Left_N° ligne écriture" selected="True" input="Left_" />
+                <SelectField field="Left_Date de saisie" selected="True" input="Left_" />
+                <SelectField field="Left_Code user" selected="True" input="Left_" />
+                <SelectField field="Right_Type user" selected="True" input="Right_" />
+                <SelectField field="Left_Date comptable" selected="True" input="Left_" />
+                <SelectField field="Left_Date pièce" selected="True" input="Left_" />
+                <SelectField field="Left_Période" selected="True" input="Left_" />
+                <SelectField field="Left_Code journal" selected="True" input="Left_" />
+                <SelectField field="Left_Libellé journal" selected="True" input="Left_" />
+                <SelectField field="Left_Libellé écriture" selected="True" input="Left_" />
+                <SelectField field="Left_Devise" selected="True" input="Left_" />
+                <SelectField field="Left_Taux de change" selected="True" input="Left_" />
+                <SelectField field="Left_Statut" selected="True" input="Left_" />
+                <SelectField field="Left_Libellé ligne écriture" selected="True" input="Left_" />
+                <SelectField field="Left_Débit" selected="True" input="Left_" />
+                <SelectField field="Left_Crédit" selected="True" input="Left_" />
+                <SelectField field="Left_Solde" selected="True" input="Left_" />
+                <SelectField field="Left_Compte" selected="True" input="Left_" />
+                <SelectField field="Left_Libellé compte" selected="True" input="Left_" />
+                <SelectField field="Left_Mandant/Client SAP" selected="True" input="Left_" />
+                <SelectField field="Left_Devise entité" selected="True" input="Left_" />
+                <SelectField field="Left_Code transaction" selected="True" input="Left_" />
+                <SelectField field="Left_Client" selected="True" input="Left_" />
+                <SelectField field="Left_Sens" selected="True" input="Left_" />
+                <SelectField field="Left_Montant" selected="True" input="Left_" />
+                <SelectField field="Left_Montant devise" selected="True" input="Left_" />
+                <SelectField field="Left_Plan comptable" selected="True" input="Left_" />
+                <SelectField field="Left_Langue" selected="True" input="Left_" />
+                <SelectField field="Right_Client" selected="False" rename="Right_Client" input="Right_" />
+                <SelectField field="Right_Code user" selected="False" rename="Right_Code user" input="Right_" />
+                <SelectField field="Right_Manuel/Automatique" selected="True" input="Right_" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+          </SelectConfiguration>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+    </Node>
+    <Node ToolID="33">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Union.Union">
+        <Position x="1686" y="630" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <ByName_ErrorMode>Warning</ByName_ErrorMode>
+          <ByName_OutputMode>All</ByName_OutputMode>
+          <Mode>ByName</Mode>
+          <SetOutputOrder value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxUnion" />
+    </Node>
+    <Node ToolID="34">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="1098" y="330" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="True" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="Code entité" selected="True" rename="Entité" />
+            <SelectField field="Nom entité" selected="True" />
+            <SelectField field="Année" selected="True" />
+            <SelectField field="N° écriture" selected="True" />
+            <SelectField field="N° ligne écriture" selected="True" />
+            <SelectField field="Date de saisie" selected="True" />
+            <SelectField field="Code user" selected="True" />
+            <SelectField field="Manuel/Automatique" selected="True" />
+            <SelectField field="Date comptable" selected="True" />
+            <SelectField field="Date pièce" selected="True" />
+            <SelectField field="Période" selected="True" />
+            <SelectField field="Code journal" selected="True" />
+            <SelectField field="Libellé journal" selected="True" />
+            <SelectField field="Libellé écriture" selected="True" />
+            <SelectField field="Devise" selected="True" />
+            <SelectField field="Taux de change" selected="True" />
+            <SelectField field="Statut" selected="True" />
+            <SelectField field="Libellé ligne écriture" selected="True" />
+            <SelectField field="Débit" selected="True" />
+            <SelectField field="Crédit" selected="True" />
+            <SelectField field="Solde" selected="True" />
+            <SelectField field="Compte" selected="True" rename="N° Compte" />
+            <SelectField field="Libellé compte" selected="True" />
+            <SelectField field="Mandant/Client SAP" selected="False" />
+            <SelectField field="Devise entité" selected="False" />
+            <SelectField field="Code transaction" selected="False" />
+            <SelectField field="Client" selected="False" />
+            <SelectField field="Sens" selected="False" />
+            <SelectField field="Montant" selected="False" />
+            <SelectField field="Montant devise" selected="False" />
+            <SelectField field="Type user" selected="False" />
+            <SelectField field="Plan comptable" selected="False" />
+            <SelectField field="Langue" selected="False" />
+            <SelectField field="*Unknown" selected="False" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="36">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="690" y="654" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="If [Manuel/Automatique] = &quot;A&quot; || [Manuel/Automatique]=&quot;S&quot; &#xA;then &quot;Manuel&quot; &#xA;else [Manuel/Automatique] = &quot;Automatique&quot; &#xA;endif" field="Manuel/Automatique" size="254" type="V_WString" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Manuel/Automatique = If [Manuel/Automatique] = "A" || [Manuel/Automatique]="S" 
+...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="4">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+        <Position x="54" y="54" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Passwords />
+          <File RecordLimit="" SearchSubDirs="False" FileFormat="0" OutputFileName="">C:\Users\Stevie\Downloads\Tp noté Alteryx\BKPF_.csv</File>
+          <FormatSpecificOptions>
+            <HeaderRow>True</HeaderRow>
+            <IgnoreErrors>False</IgnoreErrors>
+            <AllowShareWrite>False</AllowShareWrite>
+            <ImportLine>1</ImportLine>
+            <FieldLen>1023</FieldLen>
+            <SingleThreadRead>False</SingleThreadRead>
+            <IgnoreQuotes>DoubleQuotes</IgnoreQuotes>
+            <Delimeter>|</Delimeter>
+            <QuoteRecordBreak>False</QuoteRecordBreak>
+            <CodePage>28591</CodePage>
+          </FormatSpecificOptions>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>BKPF_.csv</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <Dependencies>
+          <Implicit />
+        </Dependencies>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="MANDT" size="1023" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\BKPF_.csv" type="V_WString" />
+            <Field name="BUKRS" size="1023" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\BKPF_.csv" type="V_WString" />
+            <Field name="BELNR" size="1023" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\BKPF_.csv" type="V_WString" />
+            <Field name="GJAHR" size="1023" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\BKPF_.csv" type="V_WString" />
+            <Field name="CPUDT" size="1023" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\BKPF_.csv" type="V_WString" />
+            <Field name="USNAM" size="1023" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\BKPF_.csv" type="V_WString" />
+            <Field name="BUDAT" size="1023" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\BKPF_.csv" type="V_WString" />
+            <Field name="BLDAT" size="1023" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\BKPF_.csv" type="V_WString" />
+            <Field name="MONAT" size="1023" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\BKPF_.csv" type="V_WString" />
+            <Field name="BLART" size="1023" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\BKPF_.csv" type="V_WString" />
+            <Field name="BKTXT" size="1023" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\BKPF_.csv" type="V_WString" />
+            <Field name="WAERS" size="1023" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\BKPF_.csv" type="V_WString" />
+            <Field name="HWAER" size="1023" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\BKPF_.csv" type="V_WString" />
+            <Field name="KURSF" size="1023" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\BKPF_.csv" type="V_WString" />
+            <Field name="TCODE" size="1023" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\BKPF_.csv" type="V_WString" />
+            <Field name="BSTAT" size="1023" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\BKPF_.csv" type="V_WString" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+    </Node>
+    <Node ToolID="7">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+        <Position x="258" y="54" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Expression><![CDATA[[Statut] = "U" || [Statut]= "L" || [Statut]= NULL()
+]]></Expression>
+          <Mode>Custom</Mode>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText><![CDATA[[Statut] = "U" || [Statut]= "L" || [Statut]= NULL()
+]]></DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+    </Node>
+    <Node ToolID="9">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+        <Position x="54" y="174" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Passwords />
+          <File RecordLimit="" SearchSubDirs="False" FileFormat="0" OutputFileName="">C:\Users\Stevie\Downloads\Tp noté Alteryx\ACDOCA_.csv</File>
+          <FormatSpecificOptions>
+            <HeaderRow>True</HeaderRow>
+            <IgnoreErrors>False</IgnoreErrors>
+            <AllowShareWrite>False</AllowShareWrite>
+            <ImportLine>1</ImportLine>
+            <FieldLen>1023</FieldLen>
+            <SingleThreadRead>False</SingleThreadRead>
+            <IgnoreQuotes>DoubleQuotes</IgnoreQuotes>
+            <Delimeter>|</Delimeter>
+            <QuoteRecordBreak>False</QuoteRecordBreak>
+            <CodePage>28591</CodePage>
+          </FormatSpecificOptions>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>ACDOCA_.csv</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <Dependencies>
+          <Implicit />
+        </Dependencies>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="RCLNT" size="1023" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\ACDOCA_.csv" type="V_WString" />
+            <Field name="RBUKRS" size="1023" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\ACDOCA_.csv" type="V_WString" />
+            <Field name="BELNR" size="1023" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\ACDOCA_.csv" type="V_WString" />
+            <Field name="GJAHR" size="1023" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\ACDOCA_.csv" type="V_WString" />
+            <Field name="BUZEI" size="1023" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\ACDOCA_.csv" type="V_WString" />
+            <Field name="SGTXT" size="1023" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\ACDOCA_.csv" type="V_WString" />
+            <Field name="DRCRK" size="1023" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\ACDOCA_.csv" type="V_WString" />
+            <Field name="WSL" size="1023" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\ACDOCA_.csv" type="V_WString" />
+            <Field name="HSL" size="1023" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\ACDOCA_.csv" type="V_WString" />
+            <Field name="RACCT" size="1023" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\ACDOCA_.csv" type="V_WString" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+    </Node>
+    <Node ToolID="16">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="354" y="162" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="if [Sens]=&quot;S&quot; then Montant else 0 endif" field="Débit" size="19.6" type="FixedDecimal" enabled="true" />
+            <FormulaField expression="if [Sens]=&quot;H&quot; then -Montant else 0 endif" field="Crédit" size="19.6" type="FixedDecimal" enabled="true" />
+            <FormulaField expression="[Débit] - [Crédit]" field="Solde" size="19.6" type="FixedDecimal" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Débit = if [Sens]="S" then Montant else 0 endif
+Crédit = if [Sens]="H" then -Mon...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="10">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+        <Position x="54" y="354" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Passwords />
+          <File RecordLimit="" SearchSubDirs="False" FileFormat="0" OutputFileName="">C:\Users\Stevie\Downloads\Tp noté Alteryx\T001_.csv</File>
+          <FormatSpecificOptions>
+            <HeaderRow>True</HeaderRow>
+            <IgnoreErrors>False</IgnoreErrors>
+            <AllowShareWrite>False</AllowShareWrite>
+            <ImportLine>1</ImportLine>
+            <FieldLen>1023</FieldLen>
+            <SingleThreadRead>False</SingleThreadRead>
+            <IgnoreQuotes>DoubleQuotes</IgnoreQuotes>
+            <Delimeter>|</Delimeter>
+            <QuoteRecordBreak>False</QuoteRecordBreak>
+            <CodePage>28591</CodePage>
+          </FormatSpecificOptions>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>T001_.csv</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <Dependencies>
+          <Implicit />
+        </Dependencies>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="MANDT" size="1023" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\T001_.csv" type="V_WString" />
+            <Field name="BUKRS" size="1023" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\T001_.csv" type="V_WString" />
+            <Field name="KTOPL" size="1023" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\T001_.csv" type="V_WString" />
+            <Field name="SPRAS" size="1023" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\T001_.csv" type="V_WString" />
+            <Field name="BUTXT" size="1023" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\T001_.csv" type="V_WString" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+    </Node>
+    <Node ToolID="20">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+        <Position x="54" y="450" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Passwords />
+          <File RecordLimit="" SearchSubDirs="False" FileFormat="0" OutputFileName="">C:\Users\Stevie\Downloads\Tp noté Alteryx\SKAT_.csv</File>
+          <FormatSpecificOptions>
+            <HeaderRow>True</HeaderRow>
+            <IgnoreErrors>False</IgnoreErrors>
+            <AllowShareWrite>False</AllowShareWrite>
+            <ImportLine>1</ImportLine>
+            <FieldLen>1023</FieldLen>
+            <SingleThreadRead>False</SingleThreadRead>
+            <IgnoreQuotes>DoubleQuotes</IgnoreQuotes>
+            <Delimeter>|</Delimeter>
+            <QuoteRecordBreak>False</QuoteRecordBreak>
+            <CodePage>28591</CodePage>
+          </FormatSpecificOptions>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>SKAT_.csv</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <Dependencies>
+          <Implicit />
+        </Dependencies>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="MANDT" size="1023" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\SKAT_.csv" type="V_WString" />
+            <Field name="SAKNR" size="1023" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\SKAT_.csv" type="V_WString" />
+            <Field name="SPRAS" size="1023" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\SKAT_.csv" type="V_WString" />
+            <Field name="KTOPL" size="1023" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\SKAT_.csv" type="V_WString" />
+            <Field name="TXT50" size="1023" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\SKAT_.csv" type="V_WString" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+    </Node>
+    <Node ToolID="21">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+        <Position x="474" y="450" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Mode>Simple</Mode>
+          <Simple>
+            <Operator>=</Operator>
+            <Field>Langue</Field>
+            <Operands>
+              <IgnoreTimeInDateTime>True</IgnoreTimeInDateTime>
+              <DateType>fixed</DateType>
+              <PeriodDate>2026-03-05 09:52:33</PeriodDate>
+              <PeriodType>
+              </PeriodType>
+              <PeriodCount>0</PeriodCount>
+              <Operand>F</Operand>
+              <StartDate>2026-03-05 09:52:33</StartDate>
+              <EndDate>2026-03-05 09:52:33</EndDate>
+            </Operands>
+          </Simple>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>[Langue] = "F"</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+    </Node>
+    <Node ToolID="26">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+        <Position x="54" y="546" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Passwords />
+          <File RecordLimit="" SearchSubDirs="False" FileFormat="0" OutputFileName="">C:\Users\Stevie\Downloads\Tp noté Alteryx\T003T_.csv</File>
+          <FormatSpecificOptions>
+            <HeaderRow>True</HeaderRow>
+            <IgnoreErrors>False</IgnoreErrors>
+            <AllowShareWrite>False</AllowShareWrite>
+            <ImportLine>1</ImportLine>
+            <FieldLen>1023</FieldLen>
+            <SingleThreadRead>False</SingleThreadRead>
+            <IgnoreQuotes>DoubleQuotes</IgnoreQuotes>
+            <Delimeter>|</Delimeter>
+            <QuoteRecordBreak>False</QuoteRecordBreak>
+            <CodePage>28591</CodePage>
+          </FormatSpecificOptions>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>T003T_.csv</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <Dependencies>
+          <Implicit />
+        </Dependencies>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="MANDT" size="1023" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\T003T_.csv" type="V_WString" />
+            <Field name="BLART" size="1023" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\T003T_.csv" type="V_WString" />
+            <Field name="SPRAS" size="1023" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\T003T_.csv" type="V_WString" />
+            <Field name="LTEXT" size="1023" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\T003T_.csv" type="V_WString" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+    </Node>
+    <Node ToolID="24">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+        <Position x="54" y="654" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Passwords />
+          <File RecordLimit="" SearchSubDirs="False" FileFormat="0" OutputFileName="">C:\Users\Stevie\Downloads\Tp noté Alteryx\USR02_.csv</File>
+          <FormatSpecificOptions>
+            <HeaderRow>True</HeaderRow>
+            <IgnoreErrors>False</IgnoreErrors>
+            <AllowShareWrite>False</AllowShareWrite>
+            <ImportLine>1</ImportLine>
+            <FieldLen>1023</FieldLen>
+            <SingleThreadRead>False</SingleThreadRead>
+            <IgnoreQuotes>DoubleQuotes</IgnoreQuotes>
+            <Delimeter>|</Delimeter>
+            <QuoteRecordBreak>False</QuoteRecordBreak>
+            <CodePage>28591</CodePage>
+          </FormatSpecificOptions>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>USR02_.csv</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <Dependencies>
+          <Implicit />
+        </Dependencies>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="MANDT" size="1023" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\USR02_.csv" type="V_WString" />
+            <Field name="BNAME" size="1023" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\USR02_.csv" type="V_WString" />
+            <Field name="USTYP" size="1023" source="File: C:\Users\Stevie\Downloads\Tp noté Alteryx\USR02_.csv" type="V_WString" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+    </Node>
+    <Node ToolID="28">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+        <Position x="474" y="546" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Mode>Simple</Mode>
+          <Simple>
+            <Operator>=</Operator>
+            <Field>Langue</Field>
+            <Operands>
+              <IgnoreTimeInDateTime>True</IgnoreTimeInDateTime>
+              <DateType>fixed</DateType>
+              <PeriodDate>2026-03-05 09:52:33</PeriodDate>
+              <PeriodType>
+              </PeriodType>
+              <PeriodCount>0</PeriodCount>
+              <Operand>F</Operand>
+              <StartDate>2026-03-05 09:52:33</StartDate>
+              <EndDate>2026-03-05 09:52:33</EndDate>
+            </Operands>
+          </Simple>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>[Langue] = "F"</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+    </Node>
+    <Node ToolID="38">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileOutput.DbFileOutput">
+        <Position x="1470" y="294" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <File MaxRecords="" FileFormat="25">C:\Users\Stevie\Downloads\Tp noté Alteryx\Objectif_stevie.xlsx|||Feuille1</File>
+          <Passwords />
+          <Disable>False</Disable>
+          <FormatSpecificOptions>
+            <MipTenantId />
+            <PreserveFormat>False</PreserveFormat>
+            <MipSensitivity />
+            <UNCLocal>False</UNCLocal>
+            <SkipFieldNames>False</SkipFieldNames>
+            <SuppressBlankFile>False</SuppressBlankFile>
+            <OutputOption>Create</OutputOption>
+          </FormatSpecificOptions>
+          <MultiFile value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Objectif_stevie.xlsx
+Query=Feuille1</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <Dependencies>
+          <Implicit />
+        </Dependencies>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileOutput" />
+    </Node>
+  </Nodes>
+  <Connections>
+    <Connection>
+      <Origin ToolID="8" Connection="Output" />
+      <Destination ToolID="7" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="11" Connection="Output" />
+      <Destination ToolID="13" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="12" Connection="Output" />
+      <Destination ToolID="14" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="13" Connection="True" />
+      <Destination ToolID="18" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="15" Connection="Join" />
+      <Destination ToolID="18" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="14" Connection="True" />
+      <Destination ToolID="16" Connection="Input" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="18" Connection="Join" />
+      <Destination ToolID="19" Connection="Input" />
+    </Connection>
+    <Connection name="#2">
+      <Origin ToolID="18" Connection="Left" />
+      <Destination ToolID="19" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="19" Connection="Output" />
+      <Destination ToolID="23" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="21" Connection="True" />
+      <Destination ToolID="23" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="22" Connection="Output" />
+      <Destination ToolID="21" Connection="Input" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="23" Connection="Join" />
+      <Destination ToolID="25" Connection="Input" />
+    </Connection>
+    <Connection name="#2">
+      <Origin ToolID="23" Connection="Left" />
+      <Destination ToolID="25" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="25" Connection="Output" />
+      <Destination ToolID="29" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="28" Connection="True" />
+      <Destination ToolID="29" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="27" Connection="Output" />
+      <Destination ToolID="28" Connection="Input" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="29" Connection="Join" />
+      <Destination ToolID="30" Connection="Input" />
+    </Connection>
+    <Connection name="#2">
+      <Origin ToolID="29" Connection="Left" />
+      <Destination ToolID="30" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="30" Connection="Output" />
+      <Destination ToolID="32" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="36" Connection="Output" />
+      <Destination ToolID="32" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="31" Connection="Output" />
+      <Destination ToolID="36" Connection="Input" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="32" Connection="Join" />
+      <Destination ToolID="33" Connection="Input" />
+    </Connection>
+    <Connection name="#2">
+      <Origin ToolID="32" Connection="Left" />
+      <Destination ToolID="33" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="33" Connection="Output" />
+      <Destination ToolID="34" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="34" Connection="Output" />
+      <Destination ToolID="38" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="4" Connection="Output" />
+      <Destination ToolID="8" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="7" Connection="True" />
+      <Destination ToolID="15" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="16" Connection="Output" />
+      <Destination ToolID="15" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="9" Connection="Output" />
+      <Destination ToolID="12" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="10" Connection="Output" />
+      <Destination ToolID="11" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="20" Connection="Output" />
+      <Destination ToolID="22" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="26" Connection="Output" />
+      <Destination ToolID="27" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="24" Connection="Output" />
+      <Destination ToolID="31" Connection="Input" />
+    </Connection>
+  </Connections>
+  <Properties>
+    <Memory default="True" />
+    <GlobalRecordLimit value="0" />
+    <TempFiles default="True" />
+    <Annotation on="True" includeToolName="False" />
+    <ConvErrorLimit value="10" />
+    <ConvErrorLimit_Stop value="False" />
+    <CancelOnError value="False" />
+    <DisableBrowse value="False" />
+    <EnablePerformanceProfiling value="False" />
+    <RunWithE2 value="True" />
+    <DefaultTZ value="Local" />
+    <PredictiveToolsCodePage value="1252" />
+    <DisableAllOutput value="False" />
+    <ShowAllMacroMessages value="False" />
+    <ShowConnectionStatusIsOn value="True" />
+    <ShowConnectionStatusOnlyWhenRunning value="True" />
+    <ZoomLevel value="0" />
+    <LayoutType>Horizontal</LayoutType>
+    <IsTemplate value="False" />
+    <MetaInfo>
+      <NameIsFileName value="True" />
+      <Name>TP_STEVIE_Partie1_</Name>
+      <Description />
+      <RootToolName />
+      <ToolVersion />
+      <ToolInDb value="False" />
+      <CategoryName />
+      <SearchTags />
+      <Author />
+      <Company />
+      <Copyright />
+      <DescriptionLink actual="" displayed="" />
+      <Example>
+        <Description />
+        <File />
+      </Example>
+      <WorkflowId value="09c5b7da-13ef-4788-a11f-194f29ebfc67" />
+      <Telemetry>
+        <PreviousWorkflowId value="e1279fc9-4858-407b-a31d-294fd4d3dc41" />
+        <OriginWorkflowId value="39210534-c6ff-434f-a5bd-acb911e71792" />
+      </Telemetry>
+      <PlatformWorkflowId value="" />
+    </MetaInfo>
+    <Events>
+      <Enabled value="True" />
+    </Events>
+  </Properties>
+</AlteryxDocument>
